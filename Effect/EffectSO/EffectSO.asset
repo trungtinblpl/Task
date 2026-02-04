@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3513f24c1c1c64876a0bcc9e8597e990, type: 3}
+  m_Name: EffectSO
+  m_EditorClassIdentifier: 
+  effects:
+  - effectType: 4
+    prefab: {fileID: 1874642368798774, guid: 6f795b4f7956b96499e9360985cb9399, type: 3}
+    lifeTime: 1
+    isUIEffect: 0
+  - effectType: 0
+    prefab: {fileID: 153256, guid: fe394d041df1a0547990f49cf653249f, type: 3}
+    lifeTime: 1
+    isUIEffect: 0
+  - effectType: 1
+    prefab: {fileID: 129898, guid: 36bdc02b23d9ca94d93bd715c0cca5c0, type: 3}
+    lifeTime: 4
+    isUIEffect: 1
+  - effectType: 3
+    prefab: {fileID: 119250, guid: 5f13e263fc70e44f397fcdc0f2cc4633, type: 3}
+    lifeTime: 1
+    isUIEffect: 0

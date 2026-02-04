@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78d8375e719124ce3846e487c0719089, type: 3}
+  m_Name: Weapon_pink
+  m_EditorClassIdentifier: 
+  WeaponView: {fileID: 5734959919256333015, guid: 4ec19b16e6dc241a1b2d36d564c9c0b1, type: 3}
+  FireCD: 0.1
+  BulletCount: 0
+  TargetType: {fileID: 11400000, guid: df95d2f5b131f4db39895b02e217334f, type: 2}

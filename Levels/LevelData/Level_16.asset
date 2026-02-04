@@ -1,0 +1,536 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8070c528dc9846389be290aa4cf3991, type: 3}
+  m_Name: Level_16
+  m_EditorClassIdentifier: 
+  LevelIndex: 16
+  Rows: 12
+  Columns: 10
+  Height: 1
+  TileView: {fileID: 2506325741126099917, guid: 13f918ebf97814545bc1703d574d86f6, type: 3}
+  TargetTypes:
+  - X: 0
+    Y: 0
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 0
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 0
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 0
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 0
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 0
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 0
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 0
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 0
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 0
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 1
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 1
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 1
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 1
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 1
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 1
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 1
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 1
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 1
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 1
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 2
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 2
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 2
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 2
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 2
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 2
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 2
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 2
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 2
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 2
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 3
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 3
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 3
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 3
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 3
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 3
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 3
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 3
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 3
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 3
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 4
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 4
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 4
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 4
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 4
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 4
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 4
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 4
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 4
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 4
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 5
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 5
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 5
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 5
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 5
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 5
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 5
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 5
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 5
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 5
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 6
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 6
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 6
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 6
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 6
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 6
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 6
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 6
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 6
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 6
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 7
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 7
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 7
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 7
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 7
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 7
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 7
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 7
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 7
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 7
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 8
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 8
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 8
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 8
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 8
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 8
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 8
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 8
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 8
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 8
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 9
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 9
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 9
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 9
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 9
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 9
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 9
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 9
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 9
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 9
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 10
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 10
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 10
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 10
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 10
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 10
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 10
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 10
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 10
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 10
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 0
+    Y: 11
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 1
+    Y: 11
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 2
+    Y: 11
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 3
+    Y: 11
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 4
+    Y: 11
+    TargetType: {fileID: 11400000, guid: e0c1ef8f17e7d4be886ca03cc1331703, type: 2}
+    CustomHeight: 0
+  - X: 5
+    Y: 11
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 6
+    Y: 11
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 7
+    Y: 11
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 8
+    Y: 11
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  - X: 9
+    Y: 11
+    TargetType: {fileID: 11400000, guid: 09eae67f6c797419893bbdd107afe247, type: 2}
+    CustomHeight: 0
+  ShooterTypes:
+  - X: 0
+    Y: 0
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: fb6962d88f0b94b9c976f785c2d238a0, type: 2}
+    LinkID: 1
+  - X: 1
+    Y: 0
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: 209c57cebf5844957890800cb8876d8b, type: 2}
+    LinkID: 1
+  - X: 0
+    Y: 1
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: 209c57cebf5844957890800cb8876d8b, type: 2}
+    LinkID: 2
+  - X: 1
+    Y: 1
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: fb6962d88f0b94b9c976f785c2d238a0, type: 2}
+    LinkID: 3
+  - X: 0
+    Y: 2
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: fb6962d88f0b94b9c976f785c2d238a0, type: 2}
+    LinkID: 2
+  - X: 1
+    Y: 2
+    BulletCount: 20
+    WeaponSO: {fileID: 11400000, guid: 209c57cebf5844957890800cb8876d8b, type: 2}
+    LinkID: 3
+  StageColumns: 2
+  ShooterStageView: {fileID: -8649340751688683273, guid: 769c91eaa3f3045f0832031213b542a6, type: 3}
+  ShooterRows: 3
+  ShooterColumns: 2
+  RandomWeaponQuota: []
